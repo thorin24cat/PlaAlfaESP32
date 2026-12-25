@@ -220,7 +220,7 @@
     "17006": {
       "municipio": "Alp",
       "comarca": "Cerdanya",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "25/12/26"
     },
     "08004": {
@@ -598,7 +598,7 @@
     "08022": {
       "municipio": "Berga",
       "comarca": "Berguedà",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "25/12/26"
     },
     "17019": {
@@ -616,7 +616,7 @@
     "17021": {
       "municipio": "Beuda",
       "comarca": "Garrotxa",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "25/12/26"
     },
     "08023": {
@@ -976,7 +976,7 @@
     "08045": {
       "municipio": "Capolat",
       "comarca": "Berguedà",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "25/12/26"
     },
     "08046": {
@@ -1006,7 +1006,7 @@
     "17044": {
       "municipio": "Cassà de la Selva",
       "comarca": "Gironès",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "25/12/26"
     },
     "08049": {
@@ -1048,7 +1048,7 @@
     "08050": {
       "municipio": "Castellar del Riu",
       "comarca": "Berguedà",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "25/12/26"
     },
     "08051": {
@@ -1366,7 +1366,7 @@
     "17901": {
       "municipio": "Cruïlles, Monells i Sant Sadurní de l'Heura",
       "comarca": "Baix Empordà",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "25/12/26"
     },
     "08074": {
@@ -1396,7 +1396,7 @@
     "17061": {
       "municipio": "Das",
       "comarca": "Cerdanya",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "25/12/26"
     },
     "43901": {
@@ -1696,7 +1696,7 @@
     "25088": {
       "municipio": "Estamariu",
       "comarca": "Alt Urgell",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "25/12/26"
     },
     "25085": {
@@ -1816,7 +1816,7 @@
     "17069": {
       "municipio": "Fontanals de Cerdanya",
       "comarca": "Cerdanya",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "25/12/26"
     },
     "17070": {
@@ -1936,7 +1936,7 @@
     "17078": {
       "municipio": "Ger",
       "comarca": "Cerdanya",
-      "peligro": "Moderat",
+      "peligro": "Baix",
       "fecha": "25/12/26"
     },
     "25912": {
@@ -2068,7 +2068,7 @@
     "25111": {
       "municipio": "Guixers",
       "comarca": "Solsonès",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "25/12/26"
     },
     "08100": {
@@ -2104,7 +2104,7 @@
     "17084": {
       "municipio": "Isòvol",
       "comarca": "Cerdanya",
-      "peligro": "Moderat",
+      "peligro": "Baix",
       "fecha": "25/12/26"
     },
     "25113": {
@@ -2776,7 +2776,7 @@
     "25126": {
       "municipio": "Llavorsí",
       "comarca": "Pallars Sobirà",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "25/12/26"
     },
     "25120": {
@@ -2794,7 +2794,7 @@
     "25127": {
       "municipio": "Lles de Cerdanya",
       "comarca": "Cerdanya",
-      "peligro": "Moderat",
+      "peligro": "Baix",
       "fecha": "25/12/26"
     },
     "08107": {
@@ -2812,7 +2812,7 @@
     "25128": {
       "municipio": "Llimiana",
       "comarca": "Pallars Jussà",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "25/12/26"
     },
     "08106": {
@@ -2872,7 +2872,7 @@
     "17097": {
       "municipio": "Madremanya",
       "comarca": "Gironès",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "25/12/26"
     },
     "17098": {
@@ -3028,7 +3028,7 @@
     "17099": {
       "municipio": "Meranges",
       "comarca": "Cerdanya",
-      "peligro": "Moderat",
+      "peligro": "Baix",
       "fecha": "25/12/26"
     },
     "17105": {
@@ -3118,7 +3118,7 @@
     "17109": {
       "municipio": "Montagut i Oix",
       "comarca": "Garrotxa",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "25/12/26"
     },
     "43086": {
@@ -3184,7 +3184,7 @@
     "08132": {
       "municipio": "Montmajor",
       "comarca": "Berguedà",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "25/12/26"
     },
     "08133": {
@@ -3286,7 +3286,7 @@
     "25146": {
       "municipio": "Navès",
       "comarca": "Solsonès",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "25/12/26"
     },
     "43098": {
@@ -3724,7 +3724,7 @@
     "25179": {
       "municipio": "Prullans",
       "comarca": "Cerdanya",
-      "peligro": "Moderat",
+      "peligro": "Baix",
       "fecha": "25/12/26"
     },
     "08175": {
@@ -3736,7 +3736,7 @@
     "17141": {
       "municipio": "Puigcerdà",
       "comarca": "Cerdanya",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "25/12/26"
     },
     "08174": {
@@ -3778,7 +3778,7 @@
     "17142": {
       "municipio": "Quart",
       "comarca": "Gironès",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "25/12/26"
     },
     "17043": {
@@ -3892,7 +3892,7 @@
     "25913": {
       "municipio": "Riu de Cerdanya",
       "comarca": "Cerdanya",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "25/12/26"
     },
     "17148": {
@@ -4024,7 +4024,7 @@
     "08190": {
       "municipio": "Saldes",
       "comarca": "Berguedà",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "25/12/26"
     },
     "17154": {
@@ -4276,7 +4276,7 @@
     "08216": {
       "municipio": "Sant Jaume de Frontanyà",
       "comarca": "Berguedà",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "25/12/26"
     },
     "17165": {
@@ -4426,7 +4426,7 @@
     "17173": {
       "municipio": "Sant Martí Vell",
       "comarca": "Gironès",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "25/12/26"
     },
     "08229": {
@@ -5170,7 +5170,7 @@
     "25234": {
       "municipio": "Tremp",
       "comarca": "Pallars Jussà",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "25/12/26"
     },
     "17204": {
@@ -5212,7 +5212,7 @@
     "17206": {
       "municipio": "Urús",
       "comarca": "Cerdanya",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "25/12/26"
     },
     "08291": {
