@@ -694,13 +694,13 @@
     "43032": {
       "municipio": "Bot",
       "comarca": "Terra Alta",
-      "peligro": "Moderat",
+      "peligro": "Alt",
       "fecha": "26/12/26"
     },
     "43033": {
       "municipio": "Botarell",
       "comarca": "Baix Camp",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "26/12/26"
     },
     "25056": {
@@ -1252,7 +1252,7 @@
     "17054": {
       "municipio": "Colera",
       "comarca": "Alt Empordà",
-      "peligro": "Moderat",
+      "peligro": "Alt",
       "fecha": "26/12/26"
     },
     "25077": {
@@ -1414,7 +1414,7 @@
     "43053": {
       "municipio": "Duesaigües",
       "comarca": "Baix Camp",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "26/12/26"
     },
     "08025": {
@@ -1504,7 +1504,7 @@
     "43104": {
       "municipio": "el Perelló",
       "comarca": "Baix Ebre",
-      "peligro": "Moderat",
+      "peligro": "Alt",
       "fecha": "26/12/26"
     },
     "43106": {
@@ -1888,7 +1888,7 @@
     "43064": {
       "municipio": "Gandesa",
       "comarca": "Terra Alta",
-      "peligro": "Moderat",
+      "peligro": "Alt",
       "fecha": "26/12/26"
     },
     "43065": {
@@ -2080,7 +2080,7 @@
     "43071": {
       "municipio": "Horta de Sant Joan",
       "comarca": "Terra Alta",
-      "peligro": "Moderat",
+      "peligro": "Alt",
       "fecha": "26/12/26"
     },
     "17083": {
@@ -2206,7 +2206,7 @@
     "43906": {
       "municipio": "l'Ampolla",
       "comarca": "Baix Ebre",
-      "peligro": "Moderat",
+      "peligro": "Alt",
       "fecha": "26/12/26"
     },
     "43016": {
@@ -3130,7 +3130,7 @@
     "43088": {
       "municipio": "Montbrió del Camp",
       "comarca": "Baix Camp",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "26/12/26"
     },
     "08125": {
@@ -3658,7 +3658,7 @@
     "17138": {
       "municipio": "Portbou",
       "comarca": "Alt Empordà",
-      "peligro": "Moderat",
+      "peligro": "Alt",
       "fecha": "26/12/26"
     },
     "43115": {
@@ -3676,7 +3676,7 @@
     "43117": {
       "municipio": "Prat de Comte",
       "comarca": "Terra Alta",
-      "peligro": "Moderat",
+      "peligro": "Alt",
       "fecha": "26/12/26"
     },
     "43118": {
@@ -3910,13 +3910,13 @@
     "43127": {
       "municipio": "Riudecanyes",
       "comarca": "Baix Camp",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "26/12/26"
     },
     "43128": {
       "municipio": "Riudecols",
       "comarca": "Baix Camp",
-      "peligro": "Baix",
+      "peligro": "Moderat",
       "fecha": "26/12/26"
     },
     "17150": {
